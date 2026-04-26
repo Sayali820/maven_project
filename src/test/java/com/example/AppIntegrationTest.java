@@ -17,6 +17,7 @@ public class AppIntegrationTest {
 
         assertEquals(32, triangle);
     }
+    
 
     @Test
     void testCircleAndSquareFlow() {
